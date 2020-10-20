@@ -1,15 +1,21 @@
 Welcome to the functional-programming wiki!
-### 19-10-2020 FP 
 
 # Wat heb ik gedaan?
 
+### 19-10-2020 FP
 Ik heb om informatie gevraagd over de tech track en wat ik kan doen om mijn Javascript weer op te frissen voor de komende lessen. 
 ik heb de opdrachten gemaakt van https://www.freecodecamp.org/learn over arrays voor het refreshen van mijn skills.
 
 Vervolgens heb ik nog een snelle kijkje genomen naar de dataset van de betaalmethodes van parkeerplaatsen en heb eruit gehaald dat een groot gedeelte 45% ongeveer met een maestro kaart betaalt.
 
 
-# Wat heb ik geleerd?
+***
+### 20-10-2020 FP
 
+Werken aan de laastste stukjes van [Freecamp code](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/iterate-through-all-an-arrays-items-using-for-loops) arrays. Deze heb ik vandaag afgerond en heb vervolgens een extra page aangemaakt in de wiki met daarin de verschillende stukjes codes die ik heb gebruikt in de opdrachten zodat ik ze makkelijk terug kan vinden en kan recyclen voor toekomstige opdrachten of om te kijken wat ze precies doen. 
+
+
+# Wat heb ik geleerd?
+Ik heb geleerd hoe je arrays kan manipuleren door verschillende stukjes code te gebruiken die ik heb geschreven als cheat sheet in 
 
 # Welke Functional patterns heb ik toegepast?
