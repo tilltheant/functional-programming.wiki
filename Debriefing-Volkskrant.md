@@ -1,4 +1,4 @@
-![](https://www.google.com/search?q=volkskrant+logo&sxsrf=ALeKk030sGKZ1Czh-RHNUR9kn3wD8g5T3g:1603194060903&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjc1YWki8PsAhVD26QKHeS-CnQQ_AUoAXoECAUQAw&biw=1428&bih=898&dpr=2#imgrc=xFVvSqxcbi9obM)
+![](https://www.volunteercorrect.nl/wp-content/uploads/2019/04/volkskrant-logo-1.jpg)
 
 # Debriefing
 
