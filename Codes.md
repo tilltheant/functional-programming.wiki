@@ -1,11 +1,11 @@
 # Strings
 
 # Arrays
-*** * shift() Haalt een item weg vanaf het einde.**
-*** * push() Zet een nieuwe item op het einde.**
+* shift() Haalt een item weg vanaf het einde.**
+* push() Zet een nieuwe item op het einde.**
 
-*** * unshift() Zet een nieuwe item op het begin.**
-*** * pop()  Haalt een item weg van het begin.**
+* unshift() Zet een nieuwe item op het begin.**
+* pop()  Haalt een item weg van het begin.**
 
 
 * Splice(#1,#2,#3) weghalen van items in een array 
