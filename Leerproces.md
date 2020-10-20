@@ -16,6 +16,6 @@ Werken aan de laastste stukjes van [Freecamp code](https://www.freecodecamp.org/
 
 
 # Wat heb ik geleerd?
-Ik heb geleerd hoe je arrays kan manipuleren door verschillende stukjes code te gebruiken die ik heb geschreven als cheat sheet in 
+Ik heb geleerd hoe je arrays kan manipuleren door verschillende stukjes code te gebruiken die ik heb geschreven als cheat sheet in [Codes](https://github.com/tilltheant/functional-programming/wiki/Codes)
 
 # Welke Functional patterns heb ik toegepast?
