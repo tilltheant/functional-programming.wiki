@@ -15,6 +15,20 @@ Vervolgens heb ik nog een snelle kijkje genomen naar de dataset van de betaalmet
 Werken aan de laastste stukjes van [Freecamp code](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/iterate-through-all-an-arrays-items-using-for-loops) arrays. Deze heb ik vandaag afgerond en heb vervolgens een extra page aangemaakt in de wiki met daarin de verschillende stukjes codes die ik heb gebruikt in de opdrachten zodat ik ze makkelijk terug kan vinden en kan recyclen voor toekomstige opdrachten of om te kijken wat ze precies doen. 
 
 
+
+### 21-10-2020 FP
+
+Vandaag werk ik aan het opschonen van de data van de vragenlijst die is ingevuld. In de les werd het een en ander uitgelegd over hoe je makkelijk data kan opschonen. Ik heb een aantal voorbeelen gekopieerd om zelf uit te proberen. 
+
+de map functie gebruiken voor het scannen van een array.
+
+```
+{
+SurveyAnswers.map(answer => answer[kolomnaam])
+}
+```
+
+
 # Wat heb ik geleerd?
 Ik heb geleerd hoe je arrays kan manipuleren door verschillende stukjes code te gebruiken die ik heb geschreven als cheat sheet in [Codes](https://github.com/tilltheant/functional-programming/wiki/Codes)
 
