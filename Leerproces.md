@@ -47,6 +47,17 @@ console.log(specialeantwoorden)
 }
 ```
 
+Voor het testen van het opschonen van data heb ik eerst mijn naam gebruikt als test, ik probeer nu te kijken of hij herkent dat er een a in mijn naam zit, dit laat ik vervolgens in de console log zien. Maar tijdens het testen zag ik dat hij alleen mijn naam liet zien.
+```
+{
+
+let naam = "anthony"
+naam.includes('a')
+console.log(naam)
+
+}
+```
+
 # Wat heb ik geleerd?
 Ik heb geleerd hoe je arrays kan manipuleren door verschillende stukjes code te gebruiken die ik heb geschreven als cheat sheet in [Codes](https://github.com/tilltheant/functional-programming/wiki/Codes)
 
