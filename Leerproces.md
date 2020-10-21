@@ -32,4 +32,18 @@ SurveyAnswers.map(answer => answer[kolomnaam])
 # Wat heb ik geleerd?
 Ik heb geleerd hoe je arrays kan manipuleren door verschillende stukjes code te gebruiken die ik heb geschreven als cheat sheet in [Codes](https://github.com/tilltheant/functional-programming/wiki/Codes)
 
+### Cheatsheet codes
+
+```
+{
+Shift()
+unshift()
+pop()
+push()
+
+Splice()
+
+}
+```
+
 # Welke Functional patterns heb ik toegepast?
