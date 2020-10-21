@@ -27,7 +27,21 @@ de map functie gebruiken voor het scannen van een array.
 SurveyAnswers.map(answer => answer[kolomnaam])
 }
 ```
+Voor mijn eigen test heb ik het stukje code hierboven gebruikt om de schoenmaat te weten van alle studenten
 
+```
+{
+console.log("script loaded")
+let kolomnaam = "schoenmaat"
+const SurveyAnswers = data;
+
+
+
+
+const specialeantwoorden = SurveyAnswers.map(answer => answer[kolomnaam])
+console.log(specialeantwoorden)
+}
+```
 
 # Wat heb ik geleerd?
 Ik heb geleerd hoe je arrays kan manipuleren door verschillende stukjes code te gebruiken die ik heb geschreven als cheat sheet in [Codes](https://github.com/tilltheant/functional-programming/wiki/Codes)
