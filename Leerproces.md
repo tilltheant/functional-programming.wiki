@@ -57,7 +57,20 @@ console.log(naam)
 
 }
 ```
+## Een stap tegelijk
 
+Tijdens het testen van mijn code ben ik erachter gekomen dat .map functie (higher order functie) gelijk een array voor je aanmaakt na het scannen van een array ik had ontzettend veel verwarring waarom de functie niet uppercase terug stuurde naar mijn variabele.
+```
+{
+let uppercase = specialeantwoorden.map(function (schoonedata, index, all) {
+
+  let test 
+  schoonedata.toUpperCase(test)
+  schoonedata.trim(test)
+  return test
+
+}
+```
 # Wat heb ik geleerd?
 Ik heb geleerd hoe je arrays kan manipuleren door verschillende stukjes code te gebruiken die ik heb geschreven als cheat sheet in [Codes](https://github.com/tilltheant/functional-programming/wiki/Codes)
 
