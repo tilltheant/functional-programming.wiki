@@ -27,6 +27,10 @@ de map functie gebruiken voor het scannen van een array.
 SurveyAnswers.map(answer => answer[kolomnaam])
 }
 ```
+
+
+Tijdens het koppelen van mijn javascript ben ik erachter gekomen dat er een bug zit in Atom, Sjors en guus hebben mij beide geholpen met het koppelen van mijn javascript zodat ik verder kon werken met het opschonen  van de data.
+
 Voor mijn eigen test heb ik het stukje code hierboven gebruikt om de schoenmaat te weten van alle studenten
 
 ```
