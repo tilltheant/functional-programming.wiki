@@ -71,6 +71,23 @@ let uppercase = specialeantwoorden.map(function (schoonedata, index, all) {
 
 }
 ```
+
+### 22-10-2020
+
+Vandaag heb ik een idee om automerken op te schonen door eerst alle auto merken in hoofdletters te zetten en vervolgens alle stukjes string die niet te maken hebben met een merk eruit te knikkeren met de hulp van sjors heb ik een code gemaakt die door de array heen scanned voor de auto merken en vervolgens kijkt of die automerken overeenkomen met een andere array waar de hard coded automerken in staan. zoja dan returned hij de waarde naar een nieuwe var.
+
+```
+{
+function merkChecker(string){
+  for (merk of automerken) {
+    if (string.includes(merk))
+    return merk
+  }
+}
+
+const schonemerken = opschonen.map(entry => merkChecker(entry));
+}
+```
 # Wat heb ik geleerd?
 Ik heb geleerd hoe je arrays kan manipuleren door verschillende stukjes code te gebruiken die ik heb geschreven als cheat sheet in [Codes](https://github.com/tilltheant/functional-programming/wiki/Codes)
 
