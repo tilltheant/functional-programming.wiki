@@ -4,6 +4,6 @@
 
 # Table of content
 
-* Debriefing Volkskrant
-* Leerproces
+* [Leerproces](https://github.com/tilltheant/functional-programming/wiki/%5B1.0%5DLeerproces)
+* Debriefing volkskrant
 * Codes
