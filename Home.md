@@ -4,6 +4,6 @@
 
 # Table of content
 
-* [Leerproces](https://github.com/tilltheant/functional-programming/wiki/%5B1.0%5DLeerproces)
-* [Debriefing Volkskrant](https://github.com/tilltheant/functional-programming/wiki/%5B1.1%5DDebriefing-Volkskrant)
-* Codes
+* [1.0 Leerproces](https://github.com/tilltheant/functional-programming/wiki/%5B1.0%5DLeerproces)
+* [2.0 Debriefing Volkskrant](https://github.com/tilltheant/functional-programming/wiki/%5B1.1%5DDebriefing-Volkskrant)
+* [3.0 Codes](https://github.com/tilltheant/functional-programming/wiki/%5B1.2%5DStan-meetings)
